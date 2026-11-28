@@ -199,8 +199,6 @@ Open the local URL provided by Vite in your browser.
 
 **V. Rachana**
 
-**MCA – Full Stack Web Development**
-
 ## Technical Skills
 
 `Java` · `Python` · `JavaScript` · `React.js` · `Node.js` · `Express.js` · `MongoDB` · `AI/ML`
